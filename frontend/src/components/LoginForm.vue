@@ -50,7 +50,7 @@ import { Label } from "@/components/ui/label"
       </div>
       <div class="mt-4 text-center text-sm">
         Don't have an account?
-        <a href="#" class="underline">
+        <a href="Register" class="underline">
           Sign up
         </a>
       </div>
